@@ -21,7 +21,7 @@ ch   onset_s    peak_s   dur_s        amp    snr  label
 The plant answered 1.11 s after the tap with an event 3.0 s long, 251 times the noise.
 ```
 
-![A real Mimosa pudica recording with the detected response](docs/img/mimosa.png)
+![A real Mimosa pudica recording with the detected response](https://raw.githubusercontent.com/cabibbz/phytospike/main/docs/img/mimosa.png)
 
 ## What it does
 

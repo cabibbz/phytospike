@@ -23,6 +23,11 @@ classifiers = [
 ]
 dependencies = ["numpy>=1.22", "scipy>=1.9"]
 
+[project.urls]
+Homepage = "https://github.com/cabibbz/phytospike"
+Repository = "https://github.com/cabibbz/phytospike"
+Issues = "https://github.com/cabibbz/phytospike/issues"
+
 [project.optional-dependencies]
 plot = ["matplotlib>=3.5"]
 serial = ["pyserial>=3.5"]
