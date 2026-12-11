@@ -5,7 +5,7 @@
 Plants signal electrically: a touched Mimosa leaf fires an action potential before it folds, a Venus flytrap counts two of them before it closes, and a wound sends a slow wave through the whole plant. Animal electrophysiology has MNE, NeuroKit and SpikeInterface. Plant recordings have had spreadsheet macros and one-off scripts. Plant signals are also thousands of times slower than neural ones, so the neural tools' filters and detectors do not fit them.
 
 ```bash
-git clone <this repository> && cd phytospike
+git clone https://github.com/cabibbz/phytospike && cd phytospike
 pip install ".[plot]"
 phytospike demo
 ```
